@@ -1,0 +1,1 @@
+GUI app based on the QT framework for generating various reports from the HomeBank "database", which is really an XML document.  Besides porting away from the PySimpleGUI framework (now a paid license!!!), one useless report was dropped and some functionality was added.  Much was rewritten to be better code than the original. 

@@ -1,0 +1,37 @@
+QHeaderView::section {
+    background-color: DarkCyan;
+    color: white; /* White text */
+    font-weight: bold;
+    padding: 5px;
+}
+QComboBox {
+    combobox-popup: 0;
+}
+QPushButton {
+    background-color: DarkCyan;
+    color: white;
+    padding: 7 12 7 12;
+    border-radius: 7;
+    stretch: 0;
+    font-style: italic;
+    font-size: 16px;
+}
+QPushButton:disabled {
+    background-color: #AFEEEE;
+    color: darkgray;
+}
+QPushButton[small="true"] {
+    font-size: 12px;
+    padding: 5 8 5 8;
+    border-radius: 5;
+}
+QDialog {
+    border-style: solid;
+    border-width: 3px;
+    border-color: blue;
+}
+QLabel[no-data="true"] {
+    font-size: 24px;
+    font-style: italic;
+    font-weight: bold;
+}
